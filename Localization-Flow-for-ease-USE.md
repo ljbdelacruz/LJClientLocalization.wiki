@@ -40,6 +40,9 @@ Feel free to modify the Base Code upon your needs right now this is my setup
 # Server Code:
 https://github.com/ljbdelacruz/NodeJS_BareBone/tree/ClientLocalization
 
+# FYI
+i am using realm as storage for localization and userdefaults for storing the localizationVersion
+
 
 
 
