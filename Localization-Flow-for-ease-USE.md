@@ -44,6 +44,9 @@ https://github.com/ljbdelacruz/NodeJS_BareBone/tree/ClientLocalization
 i am using realm as storage for localization and userdefaults for storing the localizationVersion
 
 
+# To Explore how to use the SDK feel free to access this repository:
+https://github.com/ljbdelacruz/testProject
+
 
 
 
